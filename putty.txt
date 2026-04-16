@@ -1,0 +1,303 @@
+login as: root
+root@10.140.65.160's password:
+Activate the web console with: systemctl enable --now cockpit.socket
+
+Last login: Thu Jan 29 17:46:21 2026 from 10.250.110.150
+[root@localhost ~]# ls -l/
+ls: invalid option -- '/'
+Try 'ls --help' for more information.
+[root@localhost ~]# ls -l /
+total 28
+dr-xr-xr-x.   2 root root    6 Oct 26  2024 afs
+lrwxrwxrwx.   1 root root    7 Oct 26  2024 bin -> usr/bin
+dr-xr-xr-x.   5 root root 4096 Feb 12 12:13 boot
+drwxr-xr-x.  19 root root 3360 Feb 16 16:03 dev
+drwxr-xr-x. 135 root root 8192 Feb 16 16:03 etc
+drwxr-xr-x.   3 root root   21 Jan 29 17:19 home
+lrwxrwxrwx.   1 root root    7 Oct 26  2024 lib -> usr/lib
+lrwxrwxrwx.   1 root root    9 Oct 26  2024 lib64 -> usr/lib64
+drwxr-xr-x.   2 root root    6 Oct 26  2024 media
+drwxr-xr-x.   2 root root    6 Oct 26  2024 mnt
+drwxr-xr-x.   2 root root    6 Oct 26  2024 opt
+dr-xr-xr-x. 262 root root    0 Feb 16 16:02 proc
+dr-xr-x---.   4 root root 4096 Jan 29 17:45 root
+drwxr-xr-x.  43 root root 1120 Feb 16 16:03 run
+lrwxrwxrwx.   1 root root    8 Oct 26  2024 sbin -> usr/sbin
+drwxr-xr-x.   2 root root    6 Oct 26  2024 srv
+dr-xr-xr-x.  13 root root    0 Feb 16 16:02 sys
+drwxrwxrwt.  16 root root 4096 Feb 16 16:09 tmp
+drwxr-xr-x.  12 root root  144 Jan 28 16:17 usr
+drwxr-xr-x.  20 root root 4096 Jan 28 18:06 var
+[root@localhost ~]# which ls
+alias ls='ls --color=auto'
+        /usr/bin/ls
+[root@localhost ~]# es -ef
+bash: es: command not found...
+
+
+
+[root@localhost ~]#
+[root@localhost ~]#
+[root@localhost ~]#
+[root@localhost ~]# ps -ef
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  0 16:02 ?        00:00:03 /usr/lib/systemd/systemd rhg
+root           2       0  0 16:02 ?        00:00:00 [kthreadd]
+root           3       2  0 16:02 ?        00:00:00 [pool_workqueue_release]
+root           4       2  0 16:02 ?        00:00:00 [kworker/R-kvfree_rcu_reclai
+root           5       2  0 16:02 ?        00:00:00 [kworker/R-rcu_gp]
+root           6       2  0 16:02 ?        00:00:00 [kworker/R-sync_wq]
+root           7       2  0 16:02 ?        00:00:00 [kworker/R-slub_flushwq]
+root           8       2  0 16:02 ?        00:00:00 [kworker/R-netns]
+root          10       2  0 16:02 ?        00:00:01 [kworker/0:1-events_freezabl
+root          11       2  0 16:02 ?        00:00:00 [kworker/0:0H-kblockd]
+root          12       2  0 16:02 ?        00:00:00 [kworker/u4:0-events_unbound
+root          13       2  0 16:02 ?        00:00:00 [kworker/R-mm_percpu_wq]
+root          14       2  0 16:02 ?        00:00:00 [rcu_tasks_kthread]
+root          15       2  0 16:02 ?        00:00:00 [rcu_tasks_rude_kthread]
+root          16       2  0 16:02 ?        00:00:00 [rcu_tasks_trace_kthread]
+root          17       2  0 16:02 ?        00:00:00 [ksoftirqd/0]
+root          18       2  0 16:02 ?        00:00:00 [rcu_preempt]
+root          19       2  0 16:02 ?        00:00:00 [rcu_exp_par_gp_kthread_work
+root          20       2  0 16:02 ?        00:00:00 [rcu_exp_gp_kthread_worker]
+root          21       2  0 16:02 ?        00:00:00 [migration/0]
+root          22       2  0 16:02 ?        00:00:00 [idle_inject/0]
+root          23       2  0 16:02 ?        00:00:00 [cpuhp/0]
+root          25       2  0 16:02 ?        00:00:00 [kdevtmpfs]
+root          26       2  0 16:02 ?        00:00:00 [kworker/R-inet_frag_wq]
+root          27       2  0 16:02 ?        00:00:00 [kauditd]
+root          28       2  0 16:02 ?        00:00:00 [khungtaskd]
+root          29       2  0 16:02 ?        00:00:00 [kworker/u4:1-events_unbound
+root          30       2  0 16:02 ?        00:00:00 [oom_reaper]
+root          32       2  0 16:02 ?        00:00:00 [kworker/R-writeback]
+root          33       2  0 16:02 ?        00:00:00 [kcompactd0]
+root          34       2  0 16:02 ?        00:00:00 [ksmd]
+root          35       2  0 16:02 ?        00:00:00 [khugepaged]
+root          36       2  0 16:02 ?        00:00:00 [kworker/R-kintegrityd]
+root          37       2  0 16:02 ?        00:00:00 [kworker/R-kblockd]
+root          38       2  0 16:02 ?        00:00:00 [kworker/R-blkcg_punt_bio]
+root          39       2  0 16:02 ?        00:00:00 [irq/9-acpi]
+root          40       2  0 16:02 ?        00:00:00 [kworker/R-tpm_dev_wq]
+root          41       2  0 16:02 ?        00:00:00 [kworker/R-md]
+root          42       2  0 16:02 ?        00:00:00 [kworker/R-md_bitmap]
+root          43       2  0 16:02 ?        00:00:00 [kworker/R-edac-poller]
+root          44       2  0 16:02 ?        00:00:00 [kworker/R-devfreq_wq]
+root          45       2  0 16:02 ?        00:00:00 [watchdogd]
+root          46       2  0 16:02 ?        00:00:00 [kworker/R-quota_events_unbo
+root          49       2  0 16:02 ?        00:00:00 [kswapd0]
+root          57       2  0 16:02 ?        00:00:00 [kworker/R-kthrotld]
+root          62       2  0 16:02 ?        00:00:00 [kworker/R-acpi_thermal_pm]
+root          63       2  0 16:02 ?        00:00:00 [kworker/R-kmpath_rdacd]
+root          64       2  0 16:02 ?        00:00:00 [kworker/R-kaluad]
+root          65       2  0 16:02 ?        00:00:00 [kworker/R-vfio-irqfd-cleanu
+root          66       2  0 16:02 ?        00:00:00 [kworker/R-bch_btree_io]
+root          67       2  0 16:02 ?        00:00:00 [kworker/R-bcache]
+root          68       2  0 16:02 ?        00:00:00 [kworker/R-bch_journal]
+root          70       2  0 16:02 ?        00:00:00 [kworker/R-mld]
+root          71       2  0 16:02 ?        00:00:00 [kworker/R-ipv6_addrconf]
+root          72       2  0 16:02 ?        00:00:00 [kworker/R-dsa_ordered]
+root          73       2  0 16:02 ?        00:00:00 [kworker/R-kstrp]
+root          80       2  0 16:02 ?        00:00:00 [kworker/u5:0]
+root          85       2  0 16:02 ?        00:00:00 [kworker/R-cryptd]
+root         114       2  0 16:02 ?        00:00:00 [kworker/u4:6-flush-252:0]
+root         198       2  0 16:02 ?        00:00:00 [kworker/R-charger_manager]
+root         368       2  0 16:02 ?        00:00:00 [kworker/0:3-events]
+root         421       2  0 16:02 ?        00:00:00 [kworker/R-ata_sff]
+root         425       2  0 16:02 ?        00:00:00 [scsi_eh_0]
+root         427       2  0 16:02 ?        00:00:00 [kworker/R-scsi_tmf_0]
+root         428       2  0 16:02 ?        00:00:00 [scsi_eh_1]
+root         429       2  0 16:02 ?        00:00:00 [kworker/R-scsi_tmf_1]
+root         435       2  0 16:02 ?        00:00:00 [scsi_eh_2]
+root         436       2  0 16:02 ?        00:00:00 [kworker/R-scsi_tmf_2]
+root         440       2  0 16:02 ?        00:00:00 [irq/18-vmwgfx]
+root         441       2  0 16:02 ?        00:00:00 [kworker/R-ttm]
+root         448       2  0 16:02 ?        00:00:00 [kworker/0:2H-kblockd]
+root         517       2  0 16:02 ?        00:00:00 [kworker/R-kdmflush/252:0]
+root         524       2  0 16:02 ?        00:00:00 [kworker/R-kdmflush/252:1]
+root         542       2  0 16:02 ?        00:00:00 [kworker/R-xfsalloc]
+root         543       2  0 16:02 ?        00:00:00 [kworker/R-xfs_mru_cache]
+root         545       2  0 16:02 ?        00:00:00 [kworker/R-xfs-buf/dm-0]
+root         546       2  0 16:02 ?        00:00:00 [kworker/R-xfs-conv/dm-0]
+root         547       2  0 16:02 ?        00:00:00 [kworker/R-xfs-reclaim/dm-0]
+root         548       2  0 16:02 ?        00:00:00 [kworker/R-xfs-blockgc/dm-0]
+root         549       2  0 16:02 ?        00:00:00 [kworker/R-xfs-inodegc/dm-0]
+root         550       2  0 16:02 ?        00:00:00 [kworker/R-xfs-log/dm-0]
+root         551       2  0 16:02 ?        00:00:00 [kworker/R-xfs-cil/dm-0]
+root         552       2  0 16:02 ?        00:00:00 [xfsaild/dm-0]
+root         630       1  0 16:02 ?        00:00:00 /usr/lib/systemd/systemd-jou
+root         643       1  0 16:02 ?        00:00:00 /usr/lib/systemd/systemd-ude
+root         711       2  0 16:03 ?        00:00:00 [kworker/R-xfs-buf/sda1]
+root         712       2  0 16:03 ?        00:00:00 [kworker/R-xfs-conv/sda1]
+root         713       2  0 16:03 ?        00:00:00 [kworker/R-xfs-reclaim/sda1]
+root         714       2  0 16:03 ?        00:00:00 [kworker/R-xfs-blockgc/sda1]
+root         715       2  0 16:03 ?        00:00:00 [kworker/R-xfs-inodegc/sda1]
+root         716       2  0 16:03 ?        00:00:00 [kworker/R-xfs-log/sda1]
+root         717       2  0 16:03 ?        00:00:00 [kworker/R-xfs-cil/sda1]
+root         718       2  0 16:03 ?        00:00:00 [xfsaild/sda1]
+root         724       1  0 16:03 ?        00:00:00 /sbin/auditd
+root         726     724  0 16:03 ?        00:00:00 /usr/sbin/sedispatch
+dbus         752       1  0 16:03 ?        00:00:00 /usr/bin/dbus-broker-launch
+dbus         753     752  0 16:03 ?        00:00:00 dbus-broker --log 4 --contro
+avahi        754       1  0 16:03 ?        00:00:00 avahi-daemon: running [linux
+libstor+     756       1  0 16:03 ?        00:00:00 /usr/bin/lsmd -d
+polkitd      758       1  0 16:03 ?        00:00:01 /usr/lib/polkit-1/polkitd --
+rtkit        759       1  0 16:03 ?        00:00:00 /usr/libexec/rtkit-daemon
+root         760       1  0 16:03 ?        00:00:00 /usr/libexec/accounts-daemon
+root         761       1  0 16:03 ?        00:00:00 /usr/libexec/switcheroo-cont
+root         762       1  0 16:03 ?        00:00:00 /usr/lib/systemd/systemd-log
+root         763       1  0 16:03 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root         766       1  0 16:03 ?        00:00:00 /usr/libexec/upowerd
+avahi        770     754  0 16:03 ?        00:00:00 avahi-daemon: chroot helper
+root         775       1  0 16:03 ?        00:00:00 /usr/sbin/alsactl -s -n 19 -
+root         798       1  0 16:03 ?        00:00:00 /usr/sbin/ModemManager
+root         799       1  0 16:03 ?        00:00:02 /usr/bin/python3 -s /usr/sbi
+root         905       1  0 16:03 ?        00:00:00 /usr/sbin/NetworkManager --n
+root         912       1  0 16:03 ?        00:00:00 /usr/libexec/nm-dispatcher -
+root         920       1  0 16:03 ?        00:00:00 /usr/sbin/cupsd -l
+root         922       1  0 16:03 ?        00:00:00 sshd: /usr/sbin/sshd -D [lis
+root         928       1  0 16:03 ?        00:00:00 /usr/bin/python3 -Es /usr/sb
+root         934       1  0 16:03 ?        00:00:00 /usr/sbin/atd -f
+root         935       1  0 16:03 ?        00:00:00 /usr/sbin/crond -n
+root         936       1  0 16:03 ?        00:00:00 /usr/sbin/gdm
+root         983       1  0 16:03 ?        00:00:00 /usr/sbin/rsyslogd -n
+chrony      1004       1  0 16:03 ?        00:00:00 /usr/sbin/chronyd -F 2
+root        1599       1  0 16:03 ?        00:00:00 /usr/bin/python3 -Es /usr/sb
+root        1633       1  0 16:03 ?        00:00:00 /usr/sbin/wpa_supplicant -c
+colord      1859       1  0 16:04 ?        00:00:00 /usr/libexec/colord
+root        1965     936  0 16:04 ?        00:00:00 gdm-session-worker [pam/gdm-
+vardhan     1977       1  0 16:04 ?        00:00:01 /usr/lib/systemd/systemd --u
+vardhan     1979    1977  0 16:04 ?        00:00:00 (sd-pam)
+vardhan     1996       1  0 16:04 ?        00:00:00 /usr/bin/gnome-keyring-daemo
+vardhan     2001    1965  0 16:04 tty2     00:00:00 /usr/libexec/gdm-wayland-ses
+vardhan     2004    1977  0 16:04 ?        00:00:00 /usr/bin/dbus-broker-launch
+vardhan     2006    2004  0 16:04 ?        00:00:00 dbus-broker --log 4 --contro
+vardhan     2010    2001  0 16:04 tty2     00:00:00 /usr/libexec/gnome-session-b
+vardhan     2048    1977  0 16:04 ?        00:00:00 /usr/libexec/gnome-session-c
+vardhan     2049    1977  0 16:04 ?        00:00:00 /usr/libexec/gnome-session-b
+vardhan     2067    1977  1 16:04 ?        00:00:10 /usr/bin/gnome-shell
+vardhan     2078    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfsd
+vardhan     2083    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfsd-fuse /run
+vardhan     2092    1977  0 16:04 ?        00:00:00 /usr/libexec/at-spi-bus-laun
+vardhan     2097    2092  0 16:04 ?        00:00:00 /usr/bin/dbus-broker-launch
+vardhan     2098    2097  0 16:04 ?        00:00:00 dbus-broker --log 4 --contro
+vardhan     2103    2067  0 16:04 ?        00:00:00 ibus-daemon --panel disable
+vardhan     2107    2103  0 16:04 ?        00:00:00 /usr/libexec/ibus-dconf
+vardhan     2108    2103  0 16:04 ?        00:00:03 /usr/libexec/ibus-extension-
+vardhan     2109    1977  0 16:04 ?        00:00:00 /usr/libexec/ibus-portal
+vardhan     2112    1977  0 16:04 ?        00:00:00 /usr/libexec/xdg-permission-
+vardhan     2115    1977  0 16:04 ?        00:00:00 /usr/libexec/gnome-shell-cal
+vardhan     2131    1977  0 16:04 ?        00:00:00 /usr/libexec/evolution-sourc
+vardhan     2134    1977  0 16:04 ?        00:00:00 /usr/bin/pipewire
+vardhan     2136    1977  0 16:04 ?        00:00:00 /usr/bin/wireplumber
+vardhan     2137    1977  0 16:04 ?        00:00:00 /usr/bin/pipewire-pulse
+vardhan     2151    1977  0 16:04 ?        00:00:00 /usr/libexec/goa-daemon
+vardhan     2153    1977  0 16:04 ?        00:00:00 /usr/libexec/dconf-service
+vardhan     2169    1977  0 16:04 ?        00:00:00 /usr/libexec/evolution-calen
+vardhan     2175    1977  0 16:04 ?        00:00:00 /usr/libexec/goa-identity-se
+vardhan     2185    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfs-udisks2-vo
+vardhan     2196    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfs-mtp-volume
+root        2203       1  0 16:04 ?        00:00:00 /usr/libexec/sssd/sssd_kcm -
+vardhan     2206    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfs-gphoto2-vo
+vardhan     2210    1977  0 16:04 ?        00:00:00 /usr/libexec/evolution-addre
+vardhan     2216    1977  0 16:04 ?        00:00:00 /usr/libexec/gvfs-goa-volume
+vardhan     2238    1977  0 16:04 ?        00:00:00 /usr/bin/gjs /usr/share/gnom
+vardhan     2240    1977  0 16:04 ?        00:00:00 /usr/libexec/at-spi2-registr
+vardhan     2243    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-a11y-settin
+vardhan     2246    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-color
+vardhan     2248    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-datetime
+vardhan     2250    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-housekeepin
+vardhan     2254    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-keyboard
+vardhan     2261    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-media-keys
+vardhan     2268    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-power
+vardhan     2270    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-print-notif
+vardhan     2272    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-rfkill
+vardhan     2275    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-screensaver
+vardhan     2277    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-sharing
+vardhan     2279    2049  1 16:04 ?        00:00:09 /usr/bin/gnome-software --ga
+vardhan     2280    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-smartcard
+vardhan     2282    2049  0 16:04 ?        00:00:00 /usr/libexec/gsd-disk-utilit
+vardhan     2285    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-sound
+vardhan     2293    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-usb-protect
+vardhan     2297    2049  0 16:04 ?        00:00:00 /usr/libexec/evolution-data-
+vardhan     2301    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-wacom
+vardhan     2350    1977  0 16:04 ?        00:00:00 /usr/libexec/gsd-printer
+vardhan     2379    1977  0 16:04 ?        00:00:00 /usr/bin/gjs /usr/share/gnom
+vardhan     2400    2103  0 16:04 ?        00:00:00 /usr/libexec/ibus-engine-sim
+vardhan     2422    1977  0 16:04 ?        00:00:00 /usr/libexec/xdg-desktop-por
+vardhan     2429    1977  0 16:04 ?        00:00:00 /usr/libexec/xdg-document-po
+root        2435    2429  0 16:04 ?        00:00:00 fusermount -o rw,nosuid,node
+vardhan     2443    1977  0 16:04 ?        00:00:00 /usr/libexec/xdg-desktop-por
+root        2489       2  0 16:05 ?        00:00:00 [kworker/u5:1]
+vardhan     2578    1977  0 16:05 ?        00:00:00 /usr/libexec/xdg-desktop-por
+vardhan     2594    1977  0 16:05 ?        00:00:00 /usr/libexec/gvfsd-metadata
+root        2601       1  0 16:05 ?        00:00:00 /usr/libexec/fwupd/fwupd
+vardhan     2618    1977  0 16:05 ?        00:00:00 /usr/libexec/gnome-terminal-
+vardhan     2639    2618  0 16:05 pts/0    00:00:00 bash
+root        2722     922  0 16:08 ?        00:00:00 sshd: root [priv]
+root        2729       1  0 16:08 ?        00:00:00 /usr/lib/systemd/systemd --u
+root        2731    2729  0 16:08 ?        00:00:00 (sd-pam)
+root        2743    2722  0 16:08 ?        00:00:00 sshd: root@pts/1
+root        2744    2743  0 16:08 pts/1    00:00:00 -bash
+root        2795       2  0 16:13 ?        00:00:00 [kworker/0:0]
+root        2811       1 27 16:15 ?        00:00:05 /usr/libexec/packagekitd
+root        2816    2744 99 16:16 pts/1    00:00:00 ps -ef
+[root@localhost ~]# cd /proc
+[root@localhost proc]# ls
+1     2010  22    2350  3    448  67   763        crypto         misc
+10    2048  2203  2379  30   45   68   766        devices        modules
+1004  2049  2206  2400  32   46   7    770        diskstats      mounts
+11    2067  2210  2422  33   49   70   775        dma            mtrr
+114   2078  2216  2429  34   5    71   798        driver         net
+12    2083  2238  2435  35   517  711  799        dynamic_debug  pagetypeinfo
+13    2092  2240  2443  36   524  712  8          execdomains    partitions
+14    2097  2243  2489  368  542  713  80         fb             schedstat
+15    2098  2246  25    37   543  714  85         filesystems    scsi
+1599  21    2248  2578  38   545  715  905        fs             self
+16    2103  2250  2594  39   546  716  912        interrupts     slabinfo
+1633  2107  2254  26    4    547  717  920        iomem          softirqs
+17    2108  2261  2601  40   548  718  922        ioports        stat
+18    2109  2268  2618  41   549  72   928        irq            swaps
+1859  2112  2270  2639  42   550  724  934        kallsyms       sys
+19    2115  2272  27    421  551  726  935        kcore          sysrq-trigger
+1965  2131  2275  2722  425  552  73   936        keys           sysvipc
+1977  2134  2277  2729  427  57   752  983        key-users      thread-self
+1979  2136  2279  2731  428  6    753  acpi       kmsg           timer_list
+198   2137  2280  2743  429  62   754  asound     kpagecgroup    tty
+1996  2151  2282  2744  43   63   756  buddyinfo  kpagecount     uptime
+2     2153  2285  2795  435  630  758  bus        kpageflags     version
+20    2169  2293  28    436  64   759  cgroups    loadavg        vmallocinfo
+2001  2175  2297  2811  44   643  760  cmdline    locks          vmstat
+2004  2185  23    2817  440  65   761  consoles   mdstat         zoneinfo
+2006  2196  2301  29    441  66   762  cpuinfo    meminfo
+[root@localhost proc]# uname -a
+Linux localhost.localdomain 6.12.0-107.59.3.4.el9uek.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Feb  5 11:57:02 PST 2026 x86_64 x86_64 x86_64 GNU/Linux
+[root@localhost proc]# cat /etc/os-release
+NAME="Oracle Linux Server"
+VERSION="9.7"
+ID="ol"
+ID_LIKE="fedora"
+VARIANT="Server"
+VARIANT_ID="server"
+VERSION_ID="9.7"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="Oracle Linux Server 9.7"
+ANSI_COLOR="0;31"
+CPE_NAME="cpe:/o:oracle:linux:9:7:server"
+HOME_URL="https://linux.oracle.com/"
+BUG_REPORT_URL="https://github.com/oracle/oracle-linux"
+
+ORACLE_BUGZILLA_PRODUCT="Oracle Linux 9"
+ORACLE_BUGZILLA_PRODUCT_VERSION=9.7
+ORACLE_SUPPORT_PRODUCT="Oracle Linux"
+ORACLE_SUPPORT_PRODUCT_VERSION=9.7
+[root@localhost proc]# who
+vardhan  seat0        2026-02-16 16:04 (login screen)
+vardhan  tty2         2026-02-16 16:04 (tty2)
+root     pts/1        2026-02-16 16:08 (10.140.65.220)
+[root@localhost proc]# w
+ 16:27:15 up 24 min,  3 users,  load average: 0.03, 0.08, 0.31
+USER     TTY        LOGIN@   IDLE   JCPU   PCPU WHAT
+vardhan  seat0     16:04    0.00s  0.00s  0.01s /usr/libexec/gdm-wayland-sessio
+vardhan  tty2      16:04   24:19   0.15s  0.14s /usr/libexec/gnome-session-bina
+root     pts/1     16:08    1.00s  0.13s  0.03s w
+[root@localhost proc]#
